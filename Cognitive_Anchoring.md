@@ -2,7 +2,7 @@
 
 ## The Architecture of Intentional Stability in High-Performance Environments
 
-- **Author:** [F. Dion, Ph.D.](https://orcid.org/0009-0008-2558-4897)
+- **Author:** [Dion Fryson, Ph.D.](https://orcid.org/0009-0008-2558-4897)
 - **Date:** October 2023
 - **Subject:** Psychological Mechanisms for Strategic Execution and Mental Resilience
 - **Framework:** Quantum Mindfulness Applications
@@ -186,9 +186,9 @@ The future belongs to those who can anchor their intent. Having a goal proves in
 
 *   **Baumeister, R. F., & Vohs, K. D. (2016).** *Strength model of self-regulation.*
 *   **Csikszentmihalyi, M. (1990).** *Flow: The psychology of optimal experience.*
-*   **F. Dion, Ph.D. (2023).** [The Quantum Architecture of Mind: A Cognitive Field Framework for Wave Function Collapse and Experiential Actualization](https://doi.org/10.5281/zenodo.18398406).
-*   **F. Dion, Ph.D. (2023).** [Attention as Strategic Capital](https://doi.org/10.5281/zenodo.18398599).
-*   **F. Dion, Ph.D. (2023).** [Steering Decision Through Quantum Collapse](https://doi.org/10.5281/zenodo.18398659).
+*   **Dion Fryson, Ph.D. (2023).** [The Quantum Architecture of Mind: A Cognitive Field Framework for Wave Function Collapse and Experiential Actualization](https://doi.org/10.5281/zenodo.18398406).
+*   **Dion Fryson, Ph.D. (2023).** [Attention as Strategic Capital](https://doi.org/10.5281/zenodo.18398599).
+*   **Dion Fryson, Ph.D. (2023).** [Steering Decision Through Quantum Collapse](https://doi.org/10.5281/zenodo.18398659).
 
 ---
 
@@ -196,4 +196,4 @@ The future belongs to those who can anchor their intent. Having a goal proves in
 This White Paper is adapted from [Cognitive Anchoring and Stabilizing Intent](https://doi.org/10.5281/zenodo.18398610) of the Quantum Mindfulness framework. It synthesizes clinical psychology, neuroscience, and quantum interpretations of consciousness to provide applied solutions for modern cognitive challenges.
 
 **Formal Citation:**
-F. Dion, Ph.D. (2023). *WHITE PAPER: Cognitive Anchoring*. TUOS Press. https://doi.org/10.5281/zenodo.18398612
+Dion Fryson, Ph.D. (2023). *WHITE PAPER: Cognitive Anchoring*. TUOS Press. https://doi.org/10.5281/zenodo.18398612
